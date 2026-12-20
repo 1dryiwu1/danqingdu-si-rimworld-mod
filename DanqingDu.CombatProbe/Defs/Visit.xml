@@ -1,0 +1,8 @@
+<Defs>
+  <JobDef>
+    <defName>DQD_VisitSi</defName>
+    <driverClass>DanqingDu.CombatProbe.VisitJob</driverClass>
+    <reportString>去找 TargetA 说话。</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+</Defs>

@@ -1,0 +1,11 @@
+<Defs>
+  <MainButtonDef>
+    <defName>DQD_Memoir</defName>
+    <label>回忆录</label>
+    <description>调查异常的水墨痕迹，查看祀的来历和共同经历。</description>
+    <workerClass>DanqingDu.CombatProbe.MemoirButton</workerClass>
+    <buttonVisible>true</buttonVisible>
+    <validWithClassicIdeo>true</validWithClassicIdeo>
+    <order>86</order>
+  </MainButtonDef>
+</Defs>

@@ -1,0 +1,32 @@
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>DQD_DanqingDesk</defName>
+    <label>丹青案</label>
+    <description>用于作画、记录回忆和修复残破画卷的案台。</description>
+    <thingClass>DanqingDu.CombatProbe.DanqingDesk</thingClass>
+    <graphicData><texPath>DanqingDu/Combat/Desk</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>2.1</drawSize></graphicData>
+    <altitudeLayer>Building</altitudeLayer><passability>PassThroughOnly</passability>
+    <size>(2,2)</size><statBases><MaxHitPoints>180</MaxHitPoints><WorkToBuild>800</WorkToBuild></statBases>
+    <costList><WoodLog>45</WoodLog></costList>
+    <designationCategory>Furniture</designationCategory>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>DQD_BrokenScroll</defName>
+    <label>残破画卷</label>
+    <description>绑定祀唯一身份的残破画卷。修复完成后可让她从原物重返。</description>
+    <thingClass>DanqingDu.CombatProbe.BrokenScroll</thingClass>
+    <graphicData><texPath>DanqingDu/Combat/Scroll</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.7</drawSize></graphicData>
+    <statBases><Mass>0.5</Mass><MarketValue>1</MarketValue></statBases>
+    <stackLimit>1</stackLimit><tradeability>None</tradeability><useHitPoints>false</useHitPoints>
+    <thingCategories><li>Items</li></thingCategories>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>DQD_TradeJade</defName>
+    <label>商队玉石</label>
+    <description>商旅带来的籽玉，封有丹青印。仅从到访的部落或外来者大宗商队购买。每次修复需三枚。</description>
+    <graphicData><texPath>DanqingDu/Combat/TradeJade</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>0.52</drawSize></graphicData>
+    <statBases><Mass>0.15</Mass><MarketValue>35</MarketValue></statBases>
+    <generateAllowChance>0</generateAllowChance><generateCommonality>0</generateCommonality><stackLimit>50</stackLimit>
+    <thingCategories><li>Items</li></thingCategories>
+  </ThingDef>
+</Defs>

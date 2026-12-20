@@ -1,0 +1,81 @@
+<Defs>
+  <WorldObjectDef>
+    <defName>DQD_CourtyardWorld</defName>
+    <label>墨卷庭院</label>
+    <description>卷中的一方庭院，从殖民地的墨卷门往返。</description>
+    <worldObjectClass>DanqingDu.CombatProbe.CourtyardMapParent</worldObjectClass>
+    <texture>World/WorldObjects/JourneyDestination</texture>
+  </WorldObjectDef>
+  <MapGeneratorDef>
+    <defName>DQD_InkCourtyard</defName>
+    <label>墨卷庭院</label>
+    <validScenarioMap>false</validScenarioMap>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <genSteps><li>DQD_CourtyardLayout</li></genSteps>
+  </MapGeneratorDef>
+  <GenStepDef>
+    <defName>DQD_CourtyardLayout</defName>
+    <order>200</order>
+    <genStep Class="DanqingDu.CombatProbe.CourtyardLayout" />
+  </GenStepDef>
+  <TerrainDef ParentName="WaterShallowBase" Abstract="True" Name="DQD_InkPondBase">
+    <edgeType>Fade</edgeType>
+    <renderPrecedence>394</renderPrecedence>
+  </TerrainDef>
+  <TerrainDef ParentName="DQD_InkPondBase">
+    <defName>DQD_InkPond</defName>
+    <label>墨青池水</label>
+    <description>浅青的水墨在池中洇开，莲影浮在水面。</description>
+    <texturePath>DanqingDu/Combat/InkPond</texturePath>
+  </TerrainDef>
+  <TerrainDef ParentName="DQD_InkPondBase">
+    <defName>DQD_InkPondLeaf</defName>
+    <label>浮荷浅水</label>
+    <texturePath>DanqingDu/Combat/InkPondLeaf</texturePath>
+  </TerrainDef>
+  <TerrainDef ParentName="DQD_InkPondBase">
+    <defName>DQD_InkPondBloom</defName>
+    <label>莲花浅水</label>
+    <texturePath>DanqingDu/Combat/InkPondBloom</texturePath>
+  </TerrainDef>
+  <ThingDef ParentName="BuildingBase" Name="DQD_CourtyardProp" Abstract="True">
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <statBases><MaxHitPoints>180</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <passability>Standable</passability>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+  </ThingDef>
+  <ThingDef ParentName="DQD_CourtyardProp">
+    <defName>DQD_CourtyardGate</defName>
+    <label>墨卷门</label>
+    <description>让殖民者走到卷门旁，再选择进入墨卷。</description>
+    <graphicData><texPath>DanqingDu/Combat/Scroll</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.25</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="DQD_CourtyardProp">
+    <defName>DQD_InkPavilion</defName>
+    <label>听墨亭</label>
+    <description>小亭面向墨水浸出的莲池，柱上留有未干的墨点。</description>
+    <thingClass>DanqingDu.CombatProbe.CourtyardPavilion</thingClass>
+    <size>(5,4)</size>
+    <graphicData><texPath>DanqingDu/Combat/InkPavilion</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(6.2,6.2)</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="DQD_CourtyardProp">
+    <defName>DQD_JadeFootbridge</defName>
+    <label>青玉石桥</label>
+    <description>贴着浅水铺成的短桥。</description>
+    <size>(3,7)</size>
+    <selectable>false</selectable>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <graphicData><texPath>DanqingDu/Combat/JadeFootbridge</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3.8,8)</drawSize></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="DQD_CourtyardProp">
+    <defName>DQD_LotusWash</defName>
+    <label>水墨莲池</label>
+    <description>莲影随着浅水没入墨色。</description>
+    <selectable>false</selectable>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <graphicData><texPath>DanqingDu/Combat/LotusWash</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(9,11)</drawSize></graphicData>
+  </ThingDef>
+</Defs>

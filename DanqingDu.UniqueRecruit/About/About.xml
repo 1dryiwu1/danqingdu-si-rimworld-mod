@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>丹青渡 · 祀 | 招募</name>
+  <author>DanqingDu</author>
+  <packageId>local.danqingdu.uniquerecruit</packageId>
+  <modVersion>0.1.1</modVersion>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <description>祀的角色与唯一入队记录。请按招募、外观、战斗与剧情的顺序启用同一版本包中的三个组件。</description>
+</ModMetaData>

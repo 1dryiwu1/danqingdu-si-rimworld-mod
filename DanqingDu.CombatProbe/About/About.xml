@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>丹青渡 · 祀 | 战斗与剧情</name>
+  <author>DanqingDu</author>
+  <packageId>local.danqingdu.combatprobe</packageId>
+  <modVersion>0.8.7</modVersion>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl></li>
+    <li><packageId>local.danqingdu.uniquerecruit</packageId><displayName>丹青渡 · 祀 | 招募</displayName></li>
+    <li><packageId>local.danqingdu.appearanceprobe</packageId><displayName>丹青渡 · 祀 | 外观</displayName></li>
+  </modDependencies>
+  <loadAfter><li>brrainz.harmony</li><li>local.danqingdu.uniquerecruit</li><li>local.danqingdu.appearanceprobe</li></loadAfter>
+  <description>丹青渡 · 祀的战斗和故事。打开回忆录邀请祀入队。未征召时可与祀相处，征召后可使用河山共影、成竹在胸和两种墨龙终结技。需同时加载本地包内的招募及外观组件。非官方同人测试版。</description>
+</ModMetaData>
+

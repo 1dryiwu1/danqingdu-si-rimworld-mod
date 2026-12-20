@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseWeapon">
+    <defName>DQD_SiBlade</defName>
+    <label>玉中身</label>
+    <description>一抹玉色从画中浮起。它只认祀，也只有这一把。</description>
+    <graphicData>
+      <texPath>DanqingDu/Si/item</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.22</drawSize>
+      <onGroundRandomRotateAngle>0</onGroundRandomRotateAngle>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <thingCategories><li>WeaponsMelee</li></thingCategories>
+    <weaponClasses><li>Melee</li></weaponClasses>
+    <techLevel>Archotech</techLevel>
+    <generateAllowChance>0</generateAllowChance>
+    <generateCommonality>0</generateCommonality>
+    <relicChance>0</relicChance>
+    <tradeability>None</tradeability>
+    <smeltable>false</smeltable>
+    <burnableByRecipe>false</burnableByRecipe>
+    <statBases>
+      <Mass>2</Mass><MarketValue>0</MarketValue>
+      <DeteriorationRate>0</DeteriorationRate><Flammability>0</Flammability>
+    </statBases>
+    <tools>
+      <li>
+        <label>墨痕</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>12</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+</Defs>

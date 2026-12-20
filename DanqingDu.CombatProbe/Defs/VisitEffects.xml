@@ -1,0 +1,44 @@
+<Defs>
+  <FleckDef ParentName="FleckBase">
+    <defName>DQD_VisitBoat</defName>
+    <altitudeLayer>MoteOverheadLow</altitudeLayer>
+    <fadeInTime>0</fadeInTime><solidTime>0.065</solidTime><fadeOutTime>0.015</fadeOutTime>
+    <graphicData><texPath>DanqingDu/Combat/VisitBoat</texPath></graphicData>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>DQD_VisitFootprints</defName>
+    <altitudeLayer>MoteOverheadLow</altitudeLayer>
+    <fadeInTime>0</fadeInTime><solidTime>0.065</solidTime><fadeOutTime>0.015</fadeOutTime>
+    <graphicData><texPath>DanqingDu/Combat/VisitFootprints</texPath></graphicData>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>DQD_VisitPaper</defName>
+    <altitudeLayer>MoteOverheadLow</altitudeLayer>
+    <fadeInTime>0</fadeInTime><solidTime>0.065</solidTime><fadeOutTime>0.015</fadeOutTime>
+    <graphicData><texPath>DanqingDu/Combat/VisitPaper</texPath></graphicData>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>DQD_VisitSlip</defName>
+    <altitudeLayer>MoteOverheadLow</altitudeLayer>
+    <fadeInTime>0</fadeInTime><solidTime>0.065</solidTime><fadeOutTime>0.015</fadeOutTime>
+    <graphicData><texPath>DanqingDu/Combat/VisitSlip</texPath></graphicData>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>DQD_VisitBridge</defName>
+    <altitudeLayer>MoteOverheadLow</altitudeLayer>
+    <fadeInTime>0</fadeInTime><solidTime>0.065</solidTime><fadeOutTime>0.015</fadeOutTime>
+    <graphicData><texPath>DanqingDu/Combat/VisitBridge</texPath></graphicData>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>DQD_VisitLetters</defName>
+    <altitudeLayer>MoteOverheadLow</altitudeLayer>
+    <fadeInTime>0</fadeInTime><solidTime>0.065</solidTime><fadeOutTime>0.015</fadeOutTime>
+    <graphicData><texPath>DanqingDu/Combat/VisitLetters</texPath></graphicData>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>DQD_VisitBrush</defName>
+    <altitudeLayer>Gas</altitudeLayer>
+    <fadeInTime>0</fadeInTime><solidTime>0.065</solidTime><fadeOutTime>0.015</fadeOutTime>
+    <graphicData><texPath>DanqingDu/Combat/VisitBrush</texPath></graphicData>
+  </FleckDef>
+</Defs>

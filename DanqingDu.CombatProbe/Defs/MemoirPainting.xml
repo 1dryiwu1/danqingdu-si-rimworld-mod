@@ -1,0 +1,35 @@
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>DQD_MemoirPainting</defName>
+    <label>丹青纪念画</label>
+    <description>把殖民地的一次闲谈画成了可摆放的小幅水墨。</description>
+    <thingClass>DanqingDu.CombatProbe.MemoirPainting</thingClass>
+    <graphicData>
+      <texPath>DanqingDu/Combat/MemoirPainting</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>false</rotatable>
+    <passability>PassThroughOnly</passability>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories><li>BuildingsArt</li></thingCategories>
+    <statBases><MaxHitPoints>90</MaxHitPoints><Mass>1</Mass><Beauty>12</Beauty><MarketValue>40</MarketValue></statBases>
+  </ThingDef>
+  <JobDef>
+    <defName>DQD_PaintMemoir</defName>
+    <driverClass>DanqingDu.CombatProbe.JobDriver_PaintMemoir</driverClass>
+    <reportString>在 TargetA 绘制纪念画。</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+  <WorkGiverDef>
+    <defName>DQD_PaintMemoir</defName>
+    <label>绘制纪念画</label>
+    <giverClass>DanqingDu.CombatProbe.WorkGiver_PaintMemoir</giverClass>
+    <workType>Art</workType>
+    <priorityInType>105</priorityInType>
+    <verb>绘制</verb>
+    <gerund>绘制纪念画</gerund>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+</Defs>

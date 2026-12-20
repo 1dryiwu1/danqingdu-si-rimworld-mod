@@ -1,0 +1,11 @@
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="Caravan_Outlander_BulkGoods" or defName="Caravan_Neolithic_BulkGoods"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>DQD_TradeJade</thingDef>
+        <countRange>3~9</countRange>
+      </li>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,18 @@
+<Defs>
+  <JobDef>
+    <defName>DQD_RepairScroll</defName>
+    <driverClass>DanqingDu.CombatProbe.JobDriver_RepairScroll</driverClass>
+    <reportString>在 TargetA 修复残破画卷。</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+  <WorkGiverDef>
+    <defName>DQD_RepairScroll</defName>
+    <label>修复残破画卷</label>
+    <giverClass>DanqingDu.CombatProbe.WorkGiver_RepairScroll</giverClass>
+    <workType>Art</workType>
+    <priorityInType>110</priorityInType>
+    <verb>修复</verb>
+    <gerund>修复画卷</gerund>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+</Defs>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>丹青渡 · 祀 | 外观</name>
+  <author>DanqingDu</author>
+  <packageId>local.danqingdu.appearanceprobe</packageId>
+  <modVersion>0.3.6</modVersion>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl></li>
+    <li><packageId>local.danqingdu.uniquerecruit</packageId><displayName>丹青渡 · 祀 | 招募</displayName></li>
+  </modDependencies>
+  <loadAfter><li>brrainz.harmony</li><li>local.danqingdu.uniquerecruit</li></loadAfter>
+  <description>祀的四向地图外观、分层动作与唯一专属剑「玉中身」。请同时启用同包的招募和战斗与剧情组件。非官方同人本地测试版。</description>
+</ModMetaData>

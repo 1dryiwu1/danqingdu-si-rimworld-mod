@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>DQD_InkSoul</defName>
+    <label>墨魂</label>
+    <description>从笔意中引出的墨影。友军的单体攻击会转给当前链接的敌人。敌人倒下身亡后，墨魂会在笔意剩余时间内搜寻新的目标。</description>
+    <thingClass>DanqingDu.CombatProbe.InkSoul</thingClass>
+    <graphicData>
+      <texPath>DanqingDu/Combat/InkSoul</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.78</drawSize>
+    </graphicData>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <fillPercent>0</fillPercent>
+    <selectable>true</selectable>
+    <useHitPoints>true</useHitPoints>
+    <statBases><MaxHitPoints>100</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><claimable>false</claimable><deconstructible>false</deconstructible></building>
+  </ThingDef>
+  <HediffDef>
+    <defName>DQD_InkStride</defName>
+    <label>丹青不渝</label>
+    <description>墨意化为轻风，短时间内提高移动速度。</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <comps>
+      <li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>240</disappearsAfterTicks></li>
+    </comps>
+    <stages><li><statFactors><MoveSpeed>1.15</MoveSpeed></statFactors></li></stages>
+  </HediffDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>DQD_InkWash</defName>
+    <altitudeLayer>MoteLow</altitudeLayer>
+    <fadeInTime>0.03</fadeInTime><solidTime>0.10</solidTime><fadeOutTime>0.82</fadeOutTime>
+    <growthRate>2.3</growthRate>
+    <graphicData><texPath>DanqingDu/Combat/InkWash</texPath></graphicData>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>DQD_InkBreath</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime><solidTime>0.032</solidTime><fadeOutTime>0.013</fadeOutTime>
+    <graphicData><texPath>DanqingDu/Combat/InkBreath</texPath></graphicData>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>DQD_InkGold</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.015</fadeInTime><solidTime>0.05</solidTime><fadeOutTime>0.10</fadeOutTime>
+    <graphicData><texPath>DanqingDu/Combat/InkGold</texPath></graphicData>
+  </FleckDef>
+</Defs>

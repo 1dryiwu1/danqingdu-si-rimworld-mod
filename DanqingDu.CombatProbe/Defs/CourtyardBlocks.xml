@@ -1,0 +1,73 @@
+<Defs>
+  <ThingDef ParentName="BuildingBase" Name="DQD_CourtyardBlock" Abstract="True">
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <size>(1,1)</size>
+    <selectable>true</selectable>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+  </ThingDef>
+  <ThingDef ParentName="DQD_CourtyardBlock">
+    <defName>DQD_InkWall</defName>
+    <label>白砖院墙</label>
+    <description>用浅色石砖错缝砌成的一格院墙。可连续砌筑，也能支撑屋顶。</description>
+    <designationCategory>Structure</designationCategory>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <coversFloor>true</coversFloor>
+    <holdsRoof>true</holdsRoof>
+    <blockLight>true</blockLight>
+    <replaceTags><li>Wall</li></replaceTags>
+    <graphicData>
+      <texPath>DanqingDu/Combat/InkWall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <linkType>Basic</linkType>
+      <linkFlags><li>Custom1</li></linkFlags>
+    </graphicData>
+    <uiIconPath>DanqingDu/Combat/InkWallIcon</uiIconPath>
+    <statBases><MaxHitPoints>300</MaxHitPoints><WorkToBuild>135</WorkToBuild><Flammability>0</Flammability></statBases>
+    <costList><BlocksSandstone>5</BlocksSandstone></costList>
+  </ThingDef>
+  <ThingDef ParentName="DQD_CourtyardBlock">
+    <defName>DQD_InkPillar</defName>
+    <label>莲纹石柱</label>
+    <description>一格雕石支柱，可在格上独立建造，并能支撑屋顶。</description>
+    <designationCategory>Structure</designationCategory>
+    <holdsRoof>true</holdsRoof>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.25</fillPercent>
+    <graphicData>
+      <texPath>DanqingDu/Combat/InkPillar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <linkType>Basic</linkType>
+      <linkFlags><li>Custom1</li></linkFlags>
+    </graphicData>
+    <uiIconPath>DanqingDu/Combat/InkPillarIcon</uiIconPath>
+    <statBases><MaxHitPoints>150</MaxHitPoints><WorkToBuild>240</WorkToBuild><Beauty>4</Beauty><Flammability>0</Flammability></statBases>
+    <costList><BlocksSandstone>10</BlocksSandstone></costList>
+  </ThingDef>
+  <ThingDef ParentName="DQD_CourtyardBlock">
+    <defName>DQD_InkLantern</defName>
+    <label>暖墨石灯</label>
+    <description>放在院路旁的一格石灯，散发温暖的琥珀色微光。</description>
+    <designationCategory>Furniture</designationCategory>
+    <passability>PassThroughOnly</passability>
+    <graphicData><texPath>DanqingDu/Combat/InkLantern</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.15</drawSize></graphicData>
+    <statBases><MaxHitPoints>100</MaxHitPoints><WorkToBuild>300</WorkToBuild><Beauty>6</Beauty><Flammability>0</Flammability></statBases>
+    <costList><BlocksSandstone>8</BlocksSandstone><Steel>4</Steel></costList>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>4</glowRadius><glowColor>(245,185,100,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+  <TerrainDef ParentName="FloorBase">
+    <defName>DQD_InkPaving</defName>
+    <label>青灰院砖</label>
+    <description>浅灰偏青的庭院铺砖，每格单独铺设。</description>
+    <texturePath>DanqingDu/Combat/InkPaving</texturePath>
+    <uiIconPath>DanqingDu/Combat/InkPavingIcon</uiIconPath>
+    <renderPrecedence>220</renderPrecedence>
+    <statBases><WorkToBuild>140</WorkToBuild><Beauty>1</Beauty><CleaningTimeFactor>0.8</CleaningTimeFactor></statBases>
+    <costList><BlocksSandstone>2</BlocksSandstone></costList>
+  </TerrainDef>
+</Defs>
